@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generator": "Aqua",
+  "generatorVersion": "1.5.0",
+  "brandingTemplateVersion": 2,
+  "repository": "chimataraghuram/testing-for-aqua",
+  "account": "chimataraghuram",
+  "uniqueProblems": 0,
+  "difficulty": {
+    "easy": 0,
+    "hard": 0,
+    "medium": 0,
+    "unknown": 0
+  },
+  "languages": {},
+  "platforms": {}
+}
